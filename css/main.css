@@ -164,6 +164,10 @@ img {
 }
 
 /* NAVIGATION */
+.header-nav--scrolled {
+  background-color: rgba(245, 230, 211, 0.98);
+}
+
 .header-nav {
   position: fixed;
   top: 0;
@@ -333,6 +337,10 @@ img {
 /* SECTIONS */
 section {
   padding: 80px 0;
+}
+
+.section--sand {
+  background-color: #f5e6d3;
 }
 
 .section-title {

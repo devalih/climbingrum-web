@@ -28,17 +28,11 @@ function initializeSmoothScrolling() {
  * Initialize scroll effects for navigation
  */
 function initializeScrollEffects() {
-    // Add scroll effect to navigation
-    window.addEventListener('scroll', function() {
-        const nav = document.querySelector('.header-nav');
-        if (nav) {
-            if (window.scrollY > 100) {
-                nav.style.backgroundColor = 'rgba(245, 230, 211, 0.98)';
-            } else {
-                nav.style.backgroundColor = 'rgba(245, 230, 211, 0.95)';
-            }
-        }
-    });
+    const nav = document.querySelector('.header-nav');
+    if (!nav) return;
+    const update = () => nav.classList.toggle('header-nav--scrolled', window.scrollY > 100);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
 }
 
 /**
